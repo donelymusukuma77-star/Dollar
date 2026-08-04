@@ -1,0 +1,16 @@
+{
+  "username": "donelymusukuma77",
+  "api_key": "a1f96e90effce343",
+  "broker": "metatrader",
+  "account_type": "real",
+  "symbol": "XAG/USD",
+  "action": "{{strategy.order.action}}",
+  "size": "0.1",
+  "tp_distance_price": "100",
+  "sl_distance_price": "20",
+  "ts_distance_price": "1000",
+  "breakeven_distance_price": "100",
+  "execution_mode": "flip",
+  "strategy": "PbD",
+  "comment": "Thanks very much"
+}
